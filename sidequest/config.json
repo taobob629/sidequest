@@ -1,0 +1,9 @@
+{
+   "storeId":"1",
+   "server":
+   {
+      "ip":"192.168.8.120",
+      "port":5555,
+      "http_url":"http://192.168.8.120:5555/netfish/api"
+   }
+}
